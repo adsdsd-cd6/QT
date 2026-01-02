@@ -254,7 +254,7 @@ void MainWindow::onSendProgress(qint64 bytes, qint64 total)
     m_taskModel->item(m_currentTaskRow, 2)->setText(QString("%1%").arg(progress));
     m_taskModel->item(m_currentTaskRow, 3)->setText("传输中");
     // 更新全局进度
-    m_globalProgressBar->setValue(progress);
+    m_globalProgressBar->setValue(progress);//dhjdhdhadhwejo
 }
 
 // 发送文件完成
