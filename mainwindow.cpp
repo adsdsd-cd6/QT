@@ -263,7 +263,7 @@ void MainWindow::onSendFinished(bool success, const QString &msg)
     if (m_currentTaskRow < 0) return;
     if (success) {
         m_taskModel->item(m_currentTaskRow, 3)->setText("发送成功");
-        m_globalProgressBar->setValue(100);
+        m_globalProgressBar->setValue(100);//dhhdhdhfdh
         m_statusLabel->setText(msg);
     } else {
         m_taskModel->item(m_currentTaskRow, 3)->setText(QString("发送失败：%1").arg(msg));
