@@ -104,7 +104,7 @@ void ClientHandler::startHandling()
 
     // ========== 5. 完成接收 ==========
     file.close();
-    socket.disconnectFromHost();//dhufhswj
+    socket.disconnectFromHost();//sjshshsdd
     emit finished(fileName);
     emit handlerFinished();
 }

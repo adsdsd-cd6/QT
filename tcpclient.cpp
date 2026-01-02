@@ -66,7 +66,7 @@ void TcpClient::startSend()
         m_socket->waitForBytesWritten(1000);
         sentSize += writeSize;
         // 发送进度更新
-        emit sendProgress(sentSize, totalSize);//dhdhhduhdd
+        emit sendProgress(sentSize, totalSize);//sdjsdjdik
     }
 
     // ========== 6. 发送完成 ==========
