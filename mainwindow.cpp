@@ -260,7 +260,7 @@ void MainWindow::onSendProgress(qint64 bytes, qint64 total)
 // 发送文件完成
 void MainWindow::onSendFinished(bool success, const QString &msg)
 {
-    if (m_currentTaskRow < 0) return;//dhjufehehs
+    if (m_currentTaskRow < 0) return;
     if (success) {
         m_taskModel->item(m_currentTaskRow, 3)->setText("发送成功");
         m_globalProgressBar->setValue(100);
