@@ -37,7 +37,7 @@ public:
 signals:
     void progressUpdated(qint64 bytesReceived, qint64 totalBytes);
     void finished(const QString &fileName);
-    void handlerFinished();
+    void handlerFinished();//dhsjiahewfduahIWOhaOhdwWUAG
 
 public slots:
     void startHandling(); // 开始处理客户端连接
