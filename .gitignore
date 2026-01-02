@@ -1,0 +1,8 @@
+../lab4/ 
+../lab5/ 
+../QTLab4/ 
+../image/ 
+../lab1/ 
+build-* 
+*.user 
+.qmake.stash 
