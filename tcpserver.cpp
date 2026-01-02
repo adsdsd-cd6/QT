@@ -97,14 +97,14 @@ void ClientHandler::startHandling()
             qWarning() << "接收数据超时，断开连接";
             file.close();
             socket.disconnectFromHost();
-            emit handlerFinished();//dshdhdhd
+            emit handlerFinished();
             return;
         }
     }
 
     // ========== 5. 完成接收 ==========
     file.close();
-    socket.disconnectFromHost();
+    socket.disconnectFromHost();//fhasewuFHeahw
     emit finished(fileName);
     emit handlerFinished();
 }
