@@ -254,13 +254,13 @@ void MainWindow::onSendProgress(qint64 bytes, qint64 total)
     m_taskModel->item(m_currentTaskRow, 2)->setText(QString("%1%").arg(progress));
     m_taskModel->item(m_currentTaskRow, 3)->setText("传输中");
     // 更新全局进度
-    m_globalProgressBar->setValue(progress);//dhjdhdhadhwejo
+    m_globalProgressBar->setValue(progress);
 }
 
 // 发送文件完成
 void MainWindow::onSendFinished(bool success, const QString &msg)
 {
-    if (m_currentTaskRow < 0) return;
+    if (m_currentTaskRow < 0) return;//dhjufehehs
     if (success) {
         m_taskModel->item(m_currentTaskRow, 3)->setText("发送成功");
         m_globalProgressBar->setValue(100);
