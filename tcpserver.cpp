@@ -97,7 +97,7 @@ void ClientHandler::startHandling()
             qWarning() << "接收数据超时，断开连接";
             file.close();
             socket.disconnectFromHost();
-            emit handlerFinished();
+            emit handlerFinished();//dshdhdhd
             return;
         }
     }
