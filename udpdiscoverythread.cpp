@@ -84,3 +84,4 @@ QString UdpDiscoveryThread::getLocalDeviceName()
 {
     return QHostInfo::localHostName();
 }
+//1
