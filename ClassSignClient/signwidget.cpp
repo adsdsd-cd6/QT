@@ -35,7 +35,7 @@ SignWidget::SignWidget(QWidget *parent)
         m_scrollLabel->setNotices(notices);
     });
 
-    QTimer::singleShot(1000, m_syncWorker, &SyncWorker::startSync);
+    QTimer::singleShot(1000, m_syncWorker, &SyncWorker::startSync);//dhsjahdajzk
 }
 
 SignWidget::~SignWidget() = default;
