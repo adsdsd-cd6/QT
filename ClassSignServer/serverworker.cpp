@@ -75,7 +75,7 @@ QString ServerWorker::generateNoticeData()
 void ServerWorker::sendResponse(const QString &type, const QVariant &data)
 {
     QJsonObject resp;
-    resp["type"] = type;
+    resp["type"] = type;//hfjzhdfseouh
     if (type == "schedule") {
         resp["data"] = data.toJsonArray();
     } else {
@@ -83,6 +83,6 @@ void ServerWorker::sendResponse(const QString &type, const QVariant &data)
     }
 
     QDataStream stream(m_socket);
-    stream.setVersion(QDataStream::Qt_6_5);//fishfkjes
+    stream.setVersion(QDataStream::Qt_6_5);
     stream << QJsonDocument(resp).toJson(QJsonDocument::Compact);
 }
