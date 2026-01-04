@@ -9,7 +9,7 @@ SyncWorker::SyncWorker(QObject *parent) : QObject(parent)
     m_serverIp = "127.0.0.1";
     m_serverPort = 8888;
 
-    m_socket = new QTcpSocket(this);
+    m_socket = new QTcpSocket(this);//djhfhujzhf
     connect(m_socket, &QTcpSocket::connected, this, &SyncWorker::onSocketConnected);
     connect(m_socket, &QTcpSocket::errorOccurred, this, &SyncWorker::onSocketError);
 
@@ -17,7 +17,7 @@ SyncWorker::SyncWorker(QObject *parent) : QObject(parent)
     m_syncTimer->setInterval(100000); // 100秒同步一次
     connect(m_syncTimer, &QTimer::timeout, this, [=]() {
         syncSchedule();
-        syncNotice();//shshshdh
+        syncNotice();
     });
 }
 
