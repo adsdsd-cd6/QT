@@ -32,7 +32,7 @@ bool DbManager::init()
         return false;
     }
 
-    return createTables();
+    return createTables();//dhwauhdajss
 }
 
 bool DbManager::createTables()

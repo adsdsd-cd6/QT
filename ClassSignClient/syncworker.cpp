@@ -9,7 +9,7 @@ SyncWorker::SyncWorker(QObject *parent) : QObject(parent)
     m_serverIp = "127.0.0.1";
     m_serverPort = 8888;
 
-    m_socket = new QTcpSocket(this);//djhfhujzhf
+    m_socket = new QTcpSocket(this);
     connect(m_socket, &QTcpSocket::connected, this, &SyncWorker::onSocketConnected);
     connect(m_socket, &QTcpSocket::errorOccurred, this, &SyncWorker::onSocketError);
 
@@ -33,7 +33,7 @@ void SyncWorker::stopSync()
     m_socket->disconnectFromHost();
 }
 
-void SyncWorker::syncSchedule()
+void SyncWorker::syncSchedule()//fsihdfjd
 {
     if (m_socket->state() != QTcpSocket::ConnectedState) {
         m_socket->connectToHost(m_serverIp, m_serverPort);
