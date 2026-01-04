@@ -18,7 +18,7 @@ SyncWorker::SyncWorker(QObject *parent) : QObject(parent)
     connect(m_syncTimer, &QTimer::timeout, this, [=]() {
         syncSchedule();
         syncNotice();
-    });
+    });//fhahdsjha
 }
 
 void SyncWorker::startSync()
