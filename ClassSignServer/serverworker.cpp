@@ -16,7 +16,7 @@ bool ServerWorker::setSocketDescriptor(qintptr socketDescriptor)
 
 void ServerWorker::onReadyRead()
 {
-    QByteArray jsonData;//hfshsk
+    QByteArray jsonData;
     QDataStream stream(m_socket);
     stream.setVersion(QDataStream::Qt_6_5);
 
@@ -83,6 +83,6 @@ void ServerWorker::sendResponse(const QString &type, const QVariant &data)
     }
 
     QDataStream stream(m_socket);
-    stream.setVersion(QDataStream::Qt_6_5);
+    stream.setVersion(QDataStream::Qt_6_5);//fishfkjes
     stream << QJsonDocument(resp).toJson(QJsonDocument::Compact);
 }
