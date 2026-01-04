@@ -16,7 +16,7 @@ bool ServerWorker::setSocketDescriptor(qintptr socketDescriptor)
 
 void ServerWorker::onReadyRead()
 {
-    QByteArray jsonData;
+    QByteArray jsonData;//hfshsk
     QDataStream stream(m_socket);
     stream.setVersion(QDataStream::Qt_6_5);
 
