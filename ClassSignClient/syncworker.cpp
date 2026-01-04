@@ -17,8 +17,8 @@ SyncWorker::SyncWorker(QObject *parent) : QObject(parent)
     m_syncTimer->setInterval(100000); // 100秒同步一次
     connect(m_syncTimer, &QTimer::timeout, this, [=]() {
         syncSchedule();
-        syncNotice();
-    });//fhahdsjha
+        syncNotice();//shshshdh
+    });
 }
 
 void SyncWorker::startSync()
