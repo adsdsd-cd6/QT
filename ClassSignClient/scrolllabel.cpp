@@ -51,7 +51,7 @@ void ScrollLabel::paintEvent(QPaintEvent *e)
     }
 }
 
-void ScrollLabel::updateScroll()
+void ScrollLabel::updateScroll()//djhakazsxlj
 {
     m_offset -= 2;
     update();
